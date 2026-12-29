@@ -1,0 +1,5 @@
+# Netlify build settings. The Netlify build writes the site's pages to dist/
+# and its server code to .netlify/, so the publish folder is dist (not dist/client).
+[build]
+  command = "bun run build"
+  publish = "dist"
